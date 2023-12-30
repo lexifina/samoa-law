@@ -1,0 +1,6 @@
+# SECOND SCHEDULE
+(Section 10)
+(of the Customs Tariff Amendment Act 1997)
+PART A – CONCESSIONS APPLICABLE TO PARTICULAR GOODS OR BODIES;
+PART B – CONCESSIONS APPLICABLE TO TRADE AGREEMENTS.
+This is available as a separate document.
