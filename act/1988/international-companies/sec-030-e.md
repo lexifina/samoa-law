@@ -1,0 +1,15 @@
+# 30E. Articles of Organisation
+(1) The articles of organisation of a limited life international company shall state the following:
+(a) if the management of the limited life international company is reserved exclusively to its members;
+(b) if the management of the limited life international company is not reserved exclusively to its members, the extent to which, the management of the limited life international company is to be vested in a manager or managers, and if so shall set out the manner in which such manager or managers are to be appointed by the members;
+(c) that, unless otherwise provided in the operating agreement, the members who are managers of the limited life international company must own at all times during the existence of the company—
+(i) an aggregate interest of not less than 1% in the income, gain, loss, deduction, or credit of the limited life international company; and
+(ii) an aggregate interest of not less than 1% in the aggregate of the paid up capital and reserves of the limited life international company;
+(d) the right, if given, and terms upon which the remaining members of the limited life
+international company may continue the business upon the death, retirement, resignation, expulsion, bankruptcy or dissolution of a member or occurrence of any other event which terminates the continued membership of a member in the limited life international company;
+(e) the right, if given, of the members to admit additional members, and the terms and conditions of the admission;
+(f) that, unless otherwise provided in the operating agreement, a member of a limited life international company is prohibited from transferring or assigning any share or other interest in the limited life international company without the approval in writing of all other members of the limited life international company, and that a transferee or an assignee of any share or other interest of a member in the limited life international company may not become a member of the limited life international company unless such transfer or assignment is approved in writing by all the members of the limited life international company other than the member transferring or assigning his or her share, shares or other interest in the limited life international company;
+(g) that the limited life international company is prohibited from issuing shares to bearer or shares warrants to bearer;
+(h) any other provision, not inconsistent with law, which the members elect to set out in the articles of organisation for the regulation of the internal affairs of the limited life international company.
+(2) Where the articles are subscribed by a trustee company they shall when registered bind the company and its members to the same extent as if each member had subscribed his or her name thereto and as if there were contained in the articles on the part of the member, his or her heirs, executors and administrators, a covenant to observe the provisions of the articles, subject to the provisions of this Act.
+(3) Sections 24 and 25 donot apply to a limited life international company.

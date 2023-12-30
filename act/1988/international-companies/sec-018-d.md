@@ -1,0 +1,2 @@
+# 18D. Consequential changes
+Any provisions of this Act referring or otherwise relating to shares, share certificates or share capital (whether in respect of their value, terms of payment, issue or allotment, amount or otherwise) shall, subject to the provisions of this Act, apply in respect of a company limited by guarantee or a company limited by both shares and guarantee, subject to such modifications as may be necessary by reason of the fact that such a company may or may not have a share capital.

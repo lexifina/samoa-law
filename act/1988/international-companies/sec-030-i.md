@@ -1,0 +1,4 @@
+# 30I. Interest in Company
+(1) The interest of all members in a limited life international company constitutes the personal estate of the member, and may be transferred or assigned as provided in the articles of organisation or operating agreement, if any.
+(2) However, if all of the other members of the limited life international company other than the member proposing to dispose of his or her or its interest do not approve of the proposed transfer or assignment by unanimous written consent, the transferee of the member’s interest shall have no right to participate in the management of the business and affairs of the limited life international company or to become a member.
+(3) The transferee is only entitled to receive the share of profits or other compensation by way of income and the return of contributions, to which that member would otherwise be entitled.
