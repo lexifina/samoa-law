@@ -1,0 +1,4 @@
+# 23A. Settlement of claims by infants
+(1) Where the payment of a sum of money has been agreed upon by way of compromise or settlement of a claim for money or damages made by or on behalf of an infant and the claim is not the subject of proceedings in any Court in Samoa, then, upon application to a Court having jurisdiction to hear proceedings to enforce the claim, that Court may authorise the execution by or on behalf of the infant of a release of the claim.
+(2) A release executed pursuant to authority given under this section shall be valid and binding in all respects.
+(3) The Court, in its discretion, may refuse any application under this section or may grant the application either unconditionally or upon or subject to such conditions as it thinks fit, whether as to the terms of the compromise or settlement, or as to the amount, payment, securing, application, or protection of the money paid or to be paid, or otherwise.
