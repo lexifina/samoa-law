@@ -1,0 +1,3 @@
+# Prisons and Corrections Act 2013
+AN ACT to repeal the Prisons Act 1967 and to provide for the re-organisation and reform of prisons in Samoa by the establishment of a Samoa Prisons and Corrections Service with necessary transitional arrangements, and by reforms to the management of prisons and the treatment of prisoners in accordance with Samoan customs and traditions and accepted practices and standards, and with an objective of providing a corrections based system, and for related purposes. [Assent date: 5 June 2013] [Commencement date of whole Act: 1 January 2015 [Commencement date of Long Title, Enactment Clause and sections 1,5 & 61(2): 30 April 2014]
+BE IT ENACTED by the Legislative Assembly of Samoa in Parliament assembled as follows:
