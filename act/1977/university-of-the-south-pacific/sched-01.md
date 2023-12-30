@@ -1,0 +1,9 @@
+# SCHEDULE 1
+Section 6(a)
+1. All that piece or parcel of land containing an area of 77 acres 1 rood and 37 point 3 perches (77a.lr.37.3p) more or less, situated at Alafua near Apia in the District of Tuamasaga being part of Parcel 75 Flur VIII Upolu and part of Court Grant 237 and being the residue of the land registered in Volume I Folio 170 of the Land Register of Samoa as the same is more particularly shown on Plan 1552 and Block Sheet U24-9 deposited in the Office of the Director of Lands, Apia.
+2. All that piece or parcel of land containing an area of 6 acres 2 roods and twenty perches (6a.2r.20p) more or less, situated at Alafua, near Apia in the District of Tuamasaga described as Parcel 438 being part of Parcel II Flur V Upolu and part of the land registered in Volume XI Folio 195 of the Land Register of Samoa as the same is more particularly delineated on Plan 2893L deposited in the Office of the Director of Lands, Apia.
+3. All that piece or parcel of land containing an area of seventeen acres 3 roods and 25 perches (17a.3r.25p) more or less, situated at Alafua near Apia in the District of Tuamasaga described as Parcel 439 being part of Parcel 10 Flur V Upolu and part of the land registered in Volume XI Folio 195 of the Land Register of Samoa as the same is more particularly delineated on Plan 2893L, deposited in the Office of the Director of Lands, Apia.
+[Subject to 3 acres (3a.Or.00p.) plus roading being excised].
+4. All that piece or parcel of land containing an area of 4 acres 2 roods and nought point 4 perches (4a.2r.00.4p)
+University of the South Pacific 7 Act 1977
+more or less, situated at Alafua near Apia in the District of Tuamasaga being the balance of Parcel 428 and part of Parcel 77 Flur VIII Upolu and being part of the land registered in Volume XI Folio 195 of the Land Register of Samoa as the same is more particularly delineated on Plan 2893L deposited in the Office of the Director of Lands, Apia.
