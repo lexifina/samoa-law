@@ -1,0 +1,4 @@
+# 72A. Offences and general penalties
+(1) A person who fails to do any act required by this Ordinance to be done and any person who does any act which this Ordinance forbids to be done commits an offence.
+(2) A person convicted of an offence under this Ordinance or any regulation made thereunder for which no special penalty is provided is liable in the case of the first offence to a fine not exceeding 2 penalty units and in the case of a second or subsequent conviction to a fine not exceeding 4 penalty units or to imprisonment for a term not exceeding 3 months.
+(3) A person who commits a breach of any rule or traffic order made by the Principal Licensing Authority or by the Board for which no special penalty is provided in this Ordinance or any regulation made under it is liable on conviction to a fine not exceeding 0.5 penalty units.
