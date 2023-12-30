@@ -1,0 +1,3 @@
+# Sentencing Act 2016
+AN ACT to set out the purposes for which defendants may be sentenced or otherwise dealt with by the courts, to promote those purposes, to aid in the public’s understanding of sentencing practices, by providing principles and guidelines to be applied by courts in sentencing or otherwise dealing with defendants, to provide a sufficient range of sentences and other means of dealing with defendants and to provide for the interests of victims of crime and for related purposes. [Assent date: 09th February 2016] [Commencement date: 01st November 2016]
+BE IT ENACTED by the Legislative Assembly of Samoa in Parliament assembled as follows:
