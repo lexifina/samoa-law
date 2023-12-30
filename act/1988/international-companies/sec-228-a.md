@@ -1,0 +1,3 @@
+# 228A. Form of company registers and records
+(1) Subject to section 103 of this Act, any register, records, accounts or documents required to be kept by an international company pursuant to this Act may be kept in written, magnetic, electronic or any other data storage form, provided that the international company can readily produce legible printed evidence of its content.
+(2) Any register, records, accounts or documents required to be kept by the Registrar pursuant to this Act may be kept in written, magnetic, electronic or any other data storage form, provided that a legible printed copy of its content can be produced.

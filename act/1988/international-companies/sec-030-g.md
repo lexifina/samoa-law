@@ -1,0 +1,6 @@
+# 30G. Members
+(1) No share in a limited life international company incorporated under this Act shall be issued until the person subscribing for such share has paid the consideration due in respect of that share.
+(2) Subject to any limitations or provisions to the contrary in the memorandum or articles of organisation, each share in a limited life international company incorporated under this Act shall be issued for money, services rendered, personal property (including other shares, debt obligations or other securities in the company), an estate in real property, a promissory note or other binding obligation to contribute money or property, or any combination thereof.
+(3) No person shall become a member of a limited life international company until that person’s name and address is entered as a member in the register of members under this Act or the articles of organisation.
+(4) Sections 68 and 69 do not apply to a limited life international company.
+(5) Neither the members of a limited life international company nor the managers of a limited life international company managed by a manager or managers are liable under a judgment, decree or order of a court, or in any other manner, for a debt, obligation or liability of the limited life international company.

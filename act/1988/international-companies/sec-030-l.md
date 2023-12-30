@@ -1,0 +1,17 @@
+# 30L. Dissolution
+(1) A limited life international company incorporated or registered under this Division shall be dissolved upon the occurrence of any of the following events:
+(a) when the period fixed for the duration of the limited life international company shall expire;
+(b) by the unanimous written agreement of all members of the limited life international company;
+(c) subject to any contrary provisions in the articles of organisation, upon the redemption, repurchase or cancellation of all the shares of any member of the limited life international company;
+(d) upon the transfer of any share or other interest in the limited life international company in contravention of the articles of organisation;
+(e) upon the death, retirement, resignation, expulsion, bankruptcy, dissolution of any member or occurrence of any other event which terminates the continue membership of any member in the limited life international company, unless the business of the limited life international company is continued by the consent of all the remaining members within 90 days following the occurrence of any such event or pursuant to a right to do so stated in the articles of organisation or operating agreement of the limited life international company.
+(2) Within 14 days following the occurrence of any of the events specified in subsection (1), the limited life international company shall file a notice of dissolution in such form as shall be prescribed by the Registrar.
+(3) Upon the occurrence of any of the events specified in subsection (1), the person named in the articles of organisation shall without further action become the liquidator or if the articles of organisation do not provide for such an appointment then the manager or managers shall without further action become the liquidator, failing which the Registrar shall appoint an official liquidator to be the liquidator of the company.
+(4) Section 11(3) does not apply to a limited life international company.
+(5) The winding up of a limited life international company shall commence from the date of appointment of the liquidator; and section 142(3) applies to a limited life international company except for the words “not being a transfer made to or with the sanction of the liquidator, other than the transfer of a share warrant”.
+(6) Within 120 days after the commencement of the winding up of a limited life international company, the liquidator shall determine the claims validly made against the company, and immediately thereafter the liquidator, subject to the retention of funds to meet the costs of the liquidation, shall pay such claims as
+are admissible against the company, repay capital contributions to members, and distribute the surplus, if any, to the members.
+(7) Upon making the payments referred to in subsection (5), the liquidator shall file with the Registrar a certificate of completion of dissolution in such form as shall be prescribed by the Registrar. The Registrar shall endorse the certificate of completion of dissolution and thereupon the existence of the limited life international company shall cease.
+(8) Section 185(2) applies to a limited life international company but the words “resident secretary” are deleted and substituted with the words “resident agent”.
+(9) Section 188(1) applies to a limited life international company but the words “section 172” are deleted and substituted with the words “section 30L”.
+(10) Sections 143, 169, 170, 171, 172, 186, and 188 and subsections (3), (4) and (5) do not apply to a limited life international company.
