@@ -1,0 +1,17 @@
+# SCHEDULE C
+ELECTION OF EXECUTIVE DIRECTORS
+1. The election of the elective executive directors shall be by ballot of the governors eligible to vote under Article XII, section 3(b)(iii) and (iv).
+2. In balloting for the 5 directors to be elected under Article XII, section 3(b)(iii), each of the governors eligible to vote shall cast for one person all of the votes to which he is entitled under Article XII, section 5(a). The 5 persons receiving the greatest number of votes shall be directors, provided that no person who received less than 19 percent of the total number of votes that can be cast (eligible votes) shall be considered elected.
+3. When 5 persons are not elected in the first ballot a second ballot shall be held in which the person who received the lowest number of votes shall be ineligible for election and in which there shall vote only (a) those governors who voted in the first ballot for a person not elected, and (b) those governors whose votes for a person elected are deemed under 4 below to have raised the votes cast for that person above 20 percent of the eligible votes.
+4. In determining whether the votes cast by a governor are to be deemed to have raised the total of any person above 20 percent of the eligible votes the 20 percent shall be deemed to include, first, the votes of the governor casting the largest number of votes for such person, then the votes of the governor casting the next largest number, and so on until 20 percent is reached.
+5. Any governor part of whose votes must be counted in order to raise the total of any person above 19 percent shall be considered as casting all of his votes for such person even if the total votes for such
+person thereby exceed 20 percent.
+6. If, after the second ballot, 5 persons have not been elected, further ballots shall be held on the same principles until 5 persons have been elected, provided that after 4 persons are elected, the fifth may be elected by a simple majority of the remaining votes and shall be deemed to have been elected by all such votes.
+7. The directors to be elected by the American Republics under Article XII, section 3(b)(iv) shall be elected as follows:
+(a) Each of the directors shall be elected separately;
+(b) In the election of the first directors, each governor representing an American Republic eligible to participate in the election shall cast for one person all the votes to which he is entitled. The person receiving the largest number of votes shall be elected provided that he has received not less than 45 percent of the total votes;
+(c) If no person is elected on the first ballot, further ballots shall be held, in each of which the person receiving the lowest number of votes shall be eliminated, until one person receives a number of votes sufficient for election under (b) above;
+(d) Governors whose votes contributed to the election of the first director shall take no part in the election of the second director;
+(e) Persons who did not succeed in the first election shall not be ineligible for election as the second director;
+(f) A majority of the votes which can be cast shall be required for election of the second director. If at the first ballot no person receives a majority, further ballots shall be held in each of which the person receiving the lowest number of votes shall be eliminated, until some person obtains a majority;
+(g) The second director shall be deemed to have been elected by all the votes which could have been cast in the ballot securing his election.
