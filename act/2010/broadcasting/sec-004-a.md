@@ -1,0 +1,2 @@
+# 4A. The Regulator and Office of the Regulator
+The Regulator under the Telecommunications Act 2005 shall be ex officio the Broadcasting Regulator and the Office of the Regulator established under the Telecommunications Act 2005 shall function as the Office of the Broadcasting Regulator in accordance with the Telecommunications Act 2005 unless and until separately appointed and administered according to this Part.
