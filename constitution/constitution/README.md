@@ -165,3 +165,5 @@ Const. · 2 versions, from 2024-12-31 (latest in force: 2025-04-07) · <https://
 | Schedules | [schedules.md](schedules.md) | 1 | 2025-04-07 |
 
 Version in force from 2025-04-07: the Constitution Amendment Act 2025 (2025, No. 1) applied to the consolidation above, from the Act as printed by the Clerk of the Legislative Assembly (copy held by FAOLEX: <https://faolex.fao.org/docs/pdf/sam240266.pdf>, retrieved 2026-12-10, sha256 09ef9e64ff0708c49ec8e069b9c763b901027fe6672b02a9aed311887296665b). tools/constitution/append.py recreates it.
+
+- `notes.json`: the Revision Notes 2008-2024 of the official consolidation (as at 31 December 2024), one entry per amended provision, from the Ministry of Justice and Courts Administration's copy.
