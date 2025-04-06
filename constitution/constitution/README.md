@@ -1,13 +1,13 @@
 # Constitution of the Independent State of Samoa 1960
 
-Const. · 1 versions, from 2024-12-31 (latest in force: 2024-12-31) · <https://firebasestorage.googleapis.com/v0/b/mjca-samoa.firebasestorage.app/o/legislation%2FConstitution%20of%20the%20Independent%20State%20of%20Samoa%201960.pdf?alt=media>
+Const. · 2 versions, from 2024-12-31 (latest in force: 2025-04-07) · <https://firebasestorage.googleapis.com/v0/b/mjca-samoa.firebasestorage.app/o/legislation%2FConstitution%20of%20the%20Independent%20State%20of%20Samoa%201960.pdf?alt=media>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
 | Art. 1 | [art-001.md](art-001.md) | 0 |  |
 | Art. 2 | [art-002.md](art-002.md) | 0 |  |
 | Art. 3 | [art-003.md](art-003.md) | 0 |  |
-| Art. 4 | [art-004.md](art-004.md) | 0 |  |
+| Art. 4 | [art-004.md](art-004.md) | 1 | 2025-04-07 |
 | Art. 5 | [art-005.md](art-005.md) | 0 |  |
 | Art. 6 | [art-006.md](art-006.md) | 0 |  |
 | Art. 7 | [art-007.md](art-007.md) | 0 |  |
@@ -68,25 +68,25 @@ Const. · 1 versions, from 2024-12-31 (latest in force: 2024-12-31) · <https://
 | Art. 62 | [art-062.md](art-062.md) | 0 |  |
 | Art. 63 | [art-063.md](art-063.md) | 0 |  |
 | Art. 64 | [art-064.md](art-064.md) | 0 |  |
-| Art. 65 | [art-065.md](art-065.md) | 0 |  |
-| Art. 66 | [art-066.md](art-066.md) | 0 |  |
-| Art. 67 | [art-067.md](art-067.md) | 0 |  |
-| Art. 68 | [art-068.md](art-068.md) | 0 |  |
+| Art. 65 | [art-065.md](art-065.md) | 1 | 2025-04-07 |
+| Art. 66 | [art-066.md](art-066.md) | 1 | 2025-04-07 |
+| Art. 67 | [art-067.md](art-067.md) | 1 | 2025-04-07 |
+| Art. 68 | [art-068.md](art-068.md) | 1 | 2025-04-07 |
 | Art. 69 | [art-069.md](art-069.md) | 0 |  |
-| Art. 70 | [art-070.md](art-070.md) | 0 |  |
+| Art. 70 | [art-070.md](art-070.md) | 1 | 2025-04-07 |
 | Art. 71 | [art-071.md](art-071.md) | 0 |  |
-| Art. 72 | [art-072.md](art-072.md) | 0 |  |
-| Art. 73 | [art-073.md](art-073.md) | 0 |  |
-| Art. 74 | [art-074.md](art-074.md) | 0 |  |
-| Art. 75 | [art-075.md](art-075.md) | 0 |  |
-| Art. 76 | [art-076.md](art-076.md) | 0 |  |
-| Art. 77 | [art-077.md](art-077.md) | 0 |  |
+| Art. 72 | [art-072.md](art-072.md) | 1 | 2025-04-07 |
+| Art. 73 | [art-073.md](art-073.md) | 1 | 2025-04-07 |
+| Art. 74 | [art-074.md](art-074.md) | 1 | 2025-04-07 |
+| Art. 75 | [art-075.md](art-075.md) | 1 | 2025-04-07 |
+| Art. 76 | [art-076.md](art-076.md) | 1 | 2025-04-07 |
+| Art. 77 | [art-077.md](art-077.md) | 1 | 2025-04-07 |
 | Art. 78 | [art-078.md](art-078.md) | 0 |  |
-| Art. 79 | [art-079.md](art-079.md) | 0 |  |
-| Art. 80 | [art-080.md](art-080.md) | 0 |  |
-| Art. 81 | [art-081.md](art-081.md) | 0 |  |
-| Art. 82A | [art-082-a.md](art-082-a.md) | 0 |  |
-| Art. 82B | [art-082-b.md](art-082-b.md) | 0 |  |
+| Art. 79 | [art-079.md](art-079.md) | 1 | 2025-04-07 |
+| Art. 80 | [art-080.md](art-080.md) | 1 | 2025-04-07 |
+| Art. 81 | [art-081.md](art-081.md) | 1 | 2025-04-07 |
+| Art. 82 | [art-082.md](art-082.md) | 1 | 2025-04-07 |
+| Art. 82A | [art-082-a.md](art-082-a.md) | 1 | 2025-04-07 |
 | Art. 83 | [art-083.md](art-083.md) | 0 |  |
 | Art. 84 | [art-084.md](art-084.md) | 0 |  |
 | Art. 85 | [art-085.md](art-085.md) | 0 |  |
@@ -98,7 +98,7 @@ Const. · 1 versions, from 2024-12-31 (latest in force: 2024-12-31) · <https://
 | Art. 91 | [art-091.md](art-091.md) | 0 |  |
 | Art. 92 | [art-092.md](art-092.md) | 0 |  |
 | Art. 93 | [art-093.md](art-093.md) | 0 |  |
-| Art. 94 | [art-094.md](art-094.md) | 0 |  |
+| Art. 94 | [art-094.md](art-094.md) | 1 | 2025-04-07 |
 | Art. 95 | [art-095.md](art-095.md) | 0 |  |
 | Art. 96 | [art-096.md](art-096.md) | 0 |  |
 | Art. 97 | [art-097.md](art-097.md) | 0 |  |
@@ -115,21 +115,21 @@ Const. · 1 versions, from 2024-12-31 (latest in force: 2024-12-31) · <https://
 | Art. 101 | [art-101.md](art-101.md) | 0 |  |
 | Art. 102 | [art-102.md](art-102.md) | 0 |  |
 | Art. 103 | [art-103.md](art-103.md) | 0 |  |
-| Art. 104 | [art-104.md](art-104.md) | 0 |  |
-| Art. 104A | [art-104-a.md](art-104-a.md) | 0 |  |
-| Art. 104B | [art-104-b.md](art-104-b.md) | 0 |  |
-| Art. 104C | [art-104-c.md](art-104-c.md) | 0 |  |
-| Art. 104D | [art-104-d.md](art-104-d.md) | 0 |  |
-| Art. 104E | [art-104-e.md](art-104-e.md) | 0 |  |
-| Art. 104F | [art-104-f.md](art-104-f.md) | 0 |  |
-| Art. 104G | [art-104-g.md](art-104-g.md) | 0 |  |
+| Art. 104 | [art-104.md](art-104.md) | 1 | 2025-04-07 |
+| Art. 104A | [art-104-a.md](art-104-a.md) | 1 | 2025-04-07 |
+| Art. 104B | [art-104-b.md](art-104-b.md) | 1 | 2025-04-07 |
+| Art. 104C | [art-104-c.md](art-104-c.md) | 1 | 2025-04-07 |
+| Art. 104D | [art-104-d.md](art-104-d.md) | 1 | 2025-04-07 |
+| Art. 104E | [art-104-e.md](art-104-e.md) | 1 | 2025-04-07 |
+| Art. 104F | [art-104-f.md](art-104-f.md) | 1 | 2025-04-07 |
+| Art. 104G | [art-104-g.md](art-104-g.md) | 1 | 2025-04-07 |
 | Art. 105 | [art-105.md](art-105.md) | 0 |  |
 | Art. 106 | [art-106.md](art-106.md) | 0 |  |
 | Art. 107 | [art-107.md](art-107.md) | 0 |  |
 | Art. 108 | [art-108.md](art-108.md) | 0 |  |
 | Art. 109 | [art-109.md](art-109.md) | 0 |  |
 | Art. 110 | [art-110.md](art-110.md) | 0 |  |
-| Art. 111 | [art-111.md](art-111.md) | 0 |  |
+| Art. 111 | [art-111.md](art-111.md) | 1 | 2025-04-07 |
 | Art. 112 | [art-112.md](art-112.md) | 0 |  |
 | Art. 113 | [art-113.md](art-113.md) | 0 |  |
 | Art. 114 | [art-114.md](art-114.md) | 0 |  |
@@ -143,6 +143,7 @@ Const. · 1 versions, from 2024-12-31 (latest in force: 2024-12-31) · <https://
 | Art. 122 | [art-122.md](art-122.md) | 0 |  |
 | Art. 123 | [art-123.md](art-123.md) | 0 |  |
 | Art. 124 | [art-124.md](art-124.md) | 0 |  |
+| Art. 125 | [art-125.md](art-125.md) | 1 | 2025-04-07 |
 | Division 1 - Supreme Court | [division-division-1-supreme-court.md](division-division-1-supreme-court.md) | 0 |  |
 | Division 2 - Court of Appeal | [division-division-2-court-of-appeal.md](division-division-2-court-of-appeal.md) | 0 |  |
 | Division 3 - Subordinate Courts | [division-division-3-subordinate-courts.md](division-division-3-subordinate-courts.md) | 0 |  |
@@ -161,4 +162,6 @@ Const. · 1 versions, from 2024-12-31 (latest in force: 2024-12-31) · <https://
 | PART XI | [part-12.md](part-12.md) | 0 |  |
 | PART XII | [part-13.md](part-13.md) | 0 |  |
 | Preamble | [preamble.md](preamble.md) | 0 |  |
-| Schedules | [schedules.md](schedules.md) | 0 |  |
+| Schedules | [schedules.md](schedules.md) | 1 | 2025-04-07 |
+
+Version in force from 2025-04-07: the Constitution Amendment Act 2025 (2025, No. 1) applied to the consolidation above, from the Act as printed by the Clerk of the Legislative Assembly (copy held by FAOLEX: <https://faolex.fao.org/docs/pdf/sam240266.pdf>, retrieved 2026-12-10, sha256 09ef9e64ff0708c49ec8e069b9c763b901027fe6672b02a9aed311887296665b). tools/constitution/append.py recreates it.
