@@ -1,2 +1,3 @@
-# 104G. Salaries and benefits
-The salaries, allowances or any other benefits for the President or Deputy President of the Land and Titles High Court, Vice President or a Judge of the Land and Titles First Court, are expenditures by law and shall be paid out of moneys appropriated by the Legislative Assembly, and as provided in the Act.
+# 104G. Salaries of the Judges of the Land and Titles Courts
+(1) The salaries of the President, the Deputy President or a Vice President of the Land and Titles Courts, or a Judge of the Land and Titles First Court, shall be determined by Act and shall be charged on the Treasury Fund.
+(2) The salaries of the President, the Deputy President or a Vice President of the Land and Titles Courts, or a Judge of the Land and Titles First Court, shall not be diminished during their period of office, unless it is a part of a general reduction of salaries applied proportionately to all persons whose salaries are determined by Act.
