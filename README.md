@@ -81,7 +81,7 @@ Every law commit is authored by the publisher, `Ministry of Justice and Courts A
 
 See [`LICENSE`](LICENSE). The Ministry states no licence for the legal texts, and their copyright status is not confirmed; they are reproduced with attribution and without change to their wording, only split into files and lines. Lexifina's own contributions (the arrangement of the history, the commit messages, the tables and the tools) are CC0 1.0.
 
-No model wrote, translated or corrected legal text, and no model runs at build time; the scripts were written by Claude Code under Lexifina's direction (see [`REPRODUCE.md`](REPRODUCE.md)).
+No model wrote, translated or corrected legal text, and no model runs at build time; the scripts were written by an AI model under Lexifina's direction (see [`REPRODUCE.md`](REPRODUCE.md)).
 
 ## Visualisations
 
