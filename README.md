@@ -9,7 +9,7 @@ The law of Samoa as a git history: one file per provision (an article of the Con
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Samoa's national law, which global-law reads at `samoa/national/acts/`.
 
-**What is in it now:** the Constitution of the Independent State of Samoa 1960 and 224 Acts and Ordinances of Samoa (15 of them Ordinances), among them the Crimes Act 2013, Criminal Procedure Act 2016, Evidence Act 2015, Labour and Employment Relations Act 2013, Companies Act 2001, Land and Titles Act 2020, Judicature Act 2020, Family Court Act 2014 and Property Law Act 1952, each in one version, the Ministry's official revised text as at 31 December 2024: 12,458 provision files in all. [`data/versions.json`](data/versions.json) lists every act with its source PDF, and each act's folder has a `README.md` listing its provisions.
+**What is in it now:** the Constitution of the Independent State of Samoa 1960 and 224 Acts and Ordinances of Samoa (15 of them Ordinances), among them the Crimes Act 2013, Criminal Procedure Act 2016, Evidence Act 2015, Labour and Employment Relations Act 2013, Companies Act 2001, Land and Titles Act 2020, Judicature Act 2020, Family Court Act 2014 and Property Law Act 1952, each in one version, the Ministry's official revised text as at 31 December 2024: 12,458 provision files in all. 44 more Acts and Ordinances (the Sentencing Act 2016, Income Tax Act 2012, Tax Administration Act 2012, Public Finance Management Act 2001 and Police Service Act 2009 among them) are in the Attorney-General's official consolidation as at 31 December 2023, read from a secondary copy of its text (see Sources), so the record now holds 268 of the 269 in the Ministry's catalogue. [`data/versions.json`](data/versions.json) lists every act with its source PDF, and each act's folder has a `README.md` listing its provisions.
 
 **Acts as passed, 2025-26:** Appropriation Act 2025-2026 (`act/2025/appropriation-2025-2026/`, in force 2025-10-29); District Development Act 2026 (`act/2026/district-development/`, in force 2026-07-01); Lands, Surveys and Environment Amendment Act 2026 (`act/2026/lands-surveys-and-environment-amendment/`, in force 2026-10-23), from the Parliament of Samoa's PDFs; each dated by its own commencement section or, when it commences on assent, its assent day. Held for a commencement date: Constitution Amendment Act 2025, Credit Information Register Act 2026, Land and Titles Amendment Act 2025, Miscellaneous (Removal of Tax Exemption for International Companies) Amendment Act 2026.
 
@@ -50,6 +50,7 @@ Opened in Claude Code, Cursor, VS Code or Codex, the clone also starts a local M
 Each law commit is dated at noon, Pacific/Apia, and carries its day in its `In-force:` trailer:
 
 - for every act here, 31 December 2024, the day the Ministry's Revision Notes say the revised text is "as at". It is not the day the act took effect (the Labour and Employment Relations Act commenced on 5 April 2013, the Constitution on 1 January 1962), nor proof of the day any amendment did;
+- for the 44 acts from the Attorney-General's consolidation, 31 December 2023, the day its Revision Notes say the text is "as at" (commits authored by `Office of the Attorney-General of Samoa`, with `Source-status: secondary copy`);
 - `tools/on.py` reads the trailer, so it shows nothing for a day before 31 December 2024: the record holds no older text.
 
 Every law commit is authored by the publisher, `Ministry of Justice and Courts Administration of Samoa (Legislative Drafting Division)`, as the oldest version available (`Kind: publisher`): no line is credited to an amending Act, because without the earlier text nobody can tell which words an amendment wrote. The move of every act to its present folder (2026-11-10) is a commit of its own (`Kind: documentation`) that changes no law text; `git log --follow` and `git blame` see through it.
@@ -64,7 +65,7 @@ Every law commit is authored by the publisher, `Ministry of Justice and Courts A
 
 ## What it does not show
 
-- **Every other Act of Samoa.** The Ministry's catalogue lists 269 consolidated Acts and Ordinances (the Constitution among them); 224 of them are here. 44 are held back: their PDF text did not pass the word-for-word and section-number checks (or has no text layer), and are listed in no file here until they do.
+- **Every other Act of Samoa.** The Ministry's catalogue lists 269 consolidated Acts and Ordinances (the Constitution among them); all of them are here. 44 did not pass the word-for-word and section-number checks on the Ministry's 2024 PDFs, so they are here in the Attorney-General's 2023 consolidation instead (as at 31 December 2023), with section boundaries found by section numbers only, until the 2024 text passes.
 - **Any text but the revision as at 31 December 2024.** The Ministry publishes no earlier versions, and the amending Acts' own texts are not here.
 - **The Samoan text of the Constitution.** Its Revision Notes and the signatures of the Constitutional Convention are left out too.
 - **Some section boundaries** in the Crimes, Companies and Property Law Acts, which were read from the PDFs' plainer text layer: a few sections may sit inside the file before them (the Property Law Act has no file for sections 35 and 53).
@@ -76,6 +77,7 @@ Every law commit is authored by the publisher, `Ministry of Justice and Courts A
 | --- | --- | --- | --- |
 | [Parliament of Samoa](https://palemene.ws/bills-acts-and-regulations/) | Acts as passed | no | English PDFs on its SharePoint; retrieved on 27 November 2026 |
 | [Ministry of Justice and Courts Administration](https://mjca.gov.ws/legislation/legislation.html) (MJCA) | Official revised versions (Legislative Drafting Division, Revision and Publication of Laws Act 2008) | no, the current revision only | One PDF per Act, each "as at 31 December 2024", read from its text layer; retrieved on 29 and 30 October and 27 November 2026 |
+| [Office of the Attorney-General](https://www.ag.gov.ws/), consolidation "Laws of Samoa 2023", via the Hugging Face dataset [endomorphosis/ipfs_samoa_laws](https://huggingface.co/datasets/endomorphosis/ipfs_samoa_laws) | Official consolidation, read from a secondary copy (a third party's text extraction of the Attorney-General's PDFs, made in September 2026) | no | Only for the 44 acts whose Ministry PDF did not pass the checks; each commit names the Attorney-General's PDF and carries `Source-status: secondary copy`; read on 13 December 2026 |
 
 ## Licence
 
